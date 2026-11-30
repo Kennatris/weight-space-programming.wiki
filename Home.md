@@ -12,4 +12,4 @@ Project owners are Kennatris and Sinan787. This wiki documents the Mixture-of-Ex
 
 [Project overview](https://github.com/Kennatris/weight-space-programming/blob/main/PROJECT.md) · [Documentation standard](https://github.com/Kennatris/weight-space-programming/wiki/Documentation-Standard) · [Decisions](https://github.com/Kennatris/weight-space-programming/blob/main/DECISIONS.md)
 
-[Issues](https://github.com/Kennatris/weight-space-programming/issues) · [Milestones](https://github.com/Kennatris/weight-space-programming/milestones)
+[Issues](https://github.com/Kennatris/weight-space-programming/issues?q=is%3Aissue) · [Milestones](https://github.com/Kennatris/weight-space-programming/milestones)
