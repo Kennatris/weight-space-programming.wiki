@@ -36,6 +36,8 @@ Record the agreed criteria and any remaining questions in the [decision log](htt
 
 See the [source summaries and versioned links](Related-Work) and the [research plan](Research-Plan) for experiment-level implications.
 
+Use the [INFORMATIK 2027 timeline](Milestones#informatik-2027-submission-and-registration) to decide whether to aim for a workshop paper in May or prepare material for the September festival. The decision depends on the selected format and the evidence available by its submission deadline.
+
 ## How to track the literature
 
 1. Use [Related work](Related-Work) as the shared reading list. Record authors, title, venue or source type, version or date, primary link, the claim being cited, and the section or result that supports it.

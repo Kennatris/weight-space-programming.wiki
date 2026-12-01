@@ -91,6 +91,8 @@ Before freezing the protocol, go through the proposed comparison with Finn, the 
 
 ## Research Roadmap
 
+The [project milestones](Milestones) set the dates for forming the core group, agreeing on the work plan, onboarding interested WDS26 classmates and preparing for INFORMATIK 2027.
+
 ### Phase 1 — Foundations
 
 - [ ] Conduct a literature review.
