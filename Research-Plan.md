@@ -87,6 +87,8 @@ Conventional quantization, pruning, low-rank decomposition, expert offloading, a
 
 Use the [source summaries](Related-Work) to trace these choices and the [manuscript plan](Manuscript-Plan) to map measurements and citations to the paper.
 
+Before freezing the protocol, go through the proposed comparison with Finn, the Quality Manager. Agree on the quality and memory thresholds, measurement and repeat policy, and the evidence needed to reproduce the runs and review the paper. Record the outcome and unresolved questions in the decision log. [Quality review with Finn](Manuscript-Plan#quality-review-with-finn) · [Decision log](https://github.com/Kennatris/weight-space-programming/blob/main/DECISIONS.md)
+
 ## Research Roadmap
 
 ### Phase 1 — Foundations

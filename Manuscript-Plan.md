@@ -12,6 +12,19 @@
 
 These are working choices for discussion by the project owners. The venue, author order and contributions, release date, and artifact publication terms still need agreement. Before the final evaluation, settle the checkpoint, workload, hardware, repeat count, practical memory threshold and quality tolerance in the [decision log](https://github.com/Kennatris/weight-space-programming/blob/main/DECISIONS.md).
 
+## Quality review with Finn
+
+Before freezing the protocol, discuss the pilot and planned paper with Finn in his role as Quality Manager. Bring the research question, the three run configurations, the proposed measurements and a draft run manifest. Ask Finn what we should check, where he sees risks in the comparison, and which review steps give us the clearest evidence for the effort involved.
+
+| Discuss with Finn | Record after the discussion |
+| --- | --- |
+| What counts as a fair comparison? | Required workload and runtime controls, acceptable quality loss, minimum meaningful memory improvement, and how to handle noisy or failed runs. |
+| How should we implement and verify the protocol? | The order of checks, repeat and warm-up policy, which steps to automate, and which preflight or independent rerun would catch the most consequential errors. |
+| What evidence should accompany the paper? | The run records, artifact versions and hashes, negative results, and how to trace manuscript figures, tables and claims back to measurements and citations. |
+| What should get a second review before release? | Which evidence and manuscript sections Finn should review, what requires a rerun or revision, and which findings can be published with stated limitations. |
+
+Record the agreed criteria and any remaining questions in the [decision log](https://github.com/Kennatris/weight-space-programming/blob/main/DECISIONS.md). Use one review checklist from protocol freeze through manuscript review so the evidence collected during the pilot answers the release questions.
+
 ## Where the sources enter the paper
 
 | Section | Use of the literature |
@@ -31,6 +44,7 @@ See the [source summaries and versioned links](Related-Work) and the [research p
 
 ## Review before release
 
+- [ ] Review the evidence and manuscript against the quality criteria agreed with Finn. Record findings and how they were addressed.
 - [ ] Reproduce the baseline and both candidates under the recorded settings, or document which runs failed and why.
 - [ ] Trace tables, figures and claims to run IDs, source versions and artifacts that can be shared.
 - [ ] Report memory, speed and quality separately, with the comparison limits and any negative results.
