@@ -78,6 +78,15 @@ The project follows an evidence-driven and reproducible research approach.
 
 Conventional quantization, pruning, low-rank decomposition, expert offloading, and distillation may serve as comparative baselines or complementary techniques.
 
+### How the literature shapes the first experiment
+
+- **Bound the intervention.** Pin the unmodified checkpoint and record its hash, the candidate hash and the changed tensor. Keep the first intervention deterministic. Sparks motivates direct editing, MEMIT motivates checking behavior beyond the target, and the security study by Wang et al. motivates artifact provenance and a clear statement of which behaviors were evaluated.
+- **Compare three matched runs.** Use the original checkpoint, a candidate reconstructed before inference and an on-demand candidate. Use the same input workload, precision and decoding settings. Record quality on the primary workload and a fixed regression workload alongside tensor reconstruction error. Set acceptable quality loss and the minimum meaningful memory improvement before evaluating the candidate.
+- **Measure what actually changes.** Guided by MoEUT, MoLE and MoLT, keep on-disk bytes, active and resident parameters, peak RAM and VRAM, and latency and throughput distinct. Record KV cache settings and expert-weight buffer lifetimes. If the runtime transfers candidate weights or factors between host and device, record transfer volume and separate cold from steady-state measurements.
+- **Control routing and claims.** Keep top-k and routing configuration fixed and record realized expert utilization, as motivated by DA-MoE. If an agent later edits weights, use WeightSpaceBench to design a separate evaluation with explicit tool and feedback budgets, an unchanged control, and separate diagnosis and repair scores.
+
+Use the [source summaries](Related-Work) to trace these choices and the [manuscript plan](Manuscript-Plan) to map measurements and citations to the paper.
+
 ## Research Roadmap
 
 ### Phase 1 — Foundations
@@ -131,6 +140,6 @@ Negative results are considered equally valuable when they contribute to underst
 
 ## Related Research
 
-- [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/)
+- [Related work](Related-Work) covers Sparks, MEMIT, WeightSpaceBench, the weight-editing security study, MoLT, MoEUT, MoLE and DA-MoE.
 - [Exploring Weight-Space Programming: Capabilities, Generalization, and Limitations](https://arxiv.org/abs/2611.09382)
 - [WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming](https://arxiv.org/abs/2611.25476)
